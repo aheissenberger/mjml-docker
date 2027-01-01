@@ -29,7 +29,7 @@
     "spec:validate": "node scripts/spec-ledger/validate-req-files.ts && node scripts/spec-ledger/validate-req-index.ts && node scripts/spec-ledger/validate-trace-events.ts"
   },
   "dependencies": {
-    "html-minifier-terser": "^7.2.0",
+    "html-minifier-terser": "^8.0.0",
     "mjml": "^5.4.1"
   },
   "devDependencies": {
